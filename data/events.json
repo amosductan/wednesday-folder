@@ -1,8 +1,55 @@
 {
   "school": "St. Cloud Elementary School",
   "mascot": "Jaguars",
-  "last_updated": "2026-11-20",
+  "last_updated": "2026-12-06",
   "weeks": [
+    {
+      "folder_date": "2026-12-02",
+      "pdf_file": "2026-12-02_wednesday_folder.pdf",
+      "summary": "Scholastic Book Fair.",
+      "events": [
+        {
+          "title": "Scholastic Book Fair",
+          "category": "school-event",
+          "details": "Saturday, December 12 10 AM-12 PM St. Cloud Elementary School 71 Sheridan Ave, West Orange, NJ Holiday Bazaar ST. CLOUD ELEMENTARY SCHOOL PTA Mini Maker Edition! New this year: ALL student",
+          "links": [
+            {
+              "label": "Sign Up / Volunteer",
+              "url": "https://bit.ly/bazaar-volunteer26"
+            }
+          ],
+          "date": "2026-12-12",
+          "date_display": "Saturday, December 12"
+        },
+        {
+          "title": "A Little Generosity...A Lot of Joy RIGHT HERE in WEST ORANGE bit.ly/WinterGiftStCDC",
+          "category": "deadline",
+          "details": "A Little Generosity...A Lot of Joy RIGHT HERE in WEST ORANGE bit.ly/WinterGiftStCDC *Donate new toys, gifts or books *Donate grocery gift cards *Venmo a donation Donations can be dropped off at St. Cloud Elem or see the link for more options! DEADLINE: DEC 8 THE ST. CLOUD DIVERSITY COUNCIL AND",
+          "links": [
+            {
+              "label": "More Info",
+              "url": "https://bit.ly/WinterGiftStCDC"
+            }
+          ],
+          "date": null,
+          "date_display": "See details"
+        },
+        {
+          "title": "PTA Membership",
+          "date": null,
+          "date_display": "2025-26 School Year",
+          "category": "membership",
+          "details": "$15 membership. Email membership@stcloudpta.org",
+          "links": [
+            {
+              "label": "Join the PTA",
+              "url": "https://stcloudpta.givebacks.com/shop"
+            }
+          ]
+        }
+      ],
+      "auto_curated": true
+    },
     {
       "folder_date": "2026-11-18",
       "pdf_file": "2026-11-18_wednesday_folder.pdf",
