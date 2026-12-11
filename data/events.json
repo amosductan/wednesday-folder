@@ -1,8 +1,63 @@
 {
   "school": "St. Cloud Elementary School",
   "mascot": "Jaguars",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-11",
   "weeks": [
+    {
+      "folder_date": "2026-12-09",
+      "pdf_file": "2026-12-09_wednesday_folder.pdf",
+      "summary": "Scholastic Book Fair.",
+      "events": [
+        {
+          "title": "Scholastic Book Fair",
+          "category": "school-event",
+          "details": "Saturday, December 12 10 AM-12 PM St. Cloud Elementary School 71 Sheridan Ave, West Orange, NJ Holiday Bazaar ST. CLOUD ELEMENTARY SCHOOL PTA Mini Maker Edition! New this year: ALL student",
+          "links": [
+            {
+              "label": "Sign Up / Volunteer",
+              "url": "https://bit.ly/bazaar-volunteer26"
+            }
+          ],
+          "date": "2026-12-12",
+          "date_display": "Saturday, December 12"
+        },
+        {
+          "title": "Winter Drive - Donations",
+          "category": "volunteer",
+          "details": "Donate towards grocery gift cards for families nominated by school counselors across the district: Venmo @jessrharrell (add “Winter Drive” in the notes) Sign up to help wrap gifts for the recipients of our drive on Sunday 12/13 10am-1pm: bit.ly/StCGiftWrap",
+          "links": [
+            {
+              "label": "More Info",
+              "url": "https://bit.ly/StCGiftWrap"
+            }
+          ],
+          "date": null,
+          "date_display": "See details"
+        },
+        {
+          "title": "PTA Membership",
+          "date": null,
+          "date_display": "2025-26 School Year",
+          "category": "membership",
+          "details": "$15 membership. Email membership@stcloudpta.org",
+          "links": [
+            {
+              "label": "Join the PTA",
+              "url": "https://stcloudpta.givebacks.com/shop"
+            }
+          ]
+        },
+        {
+          "title": "Diversity Council - Heritage Month Contributions",
+          "date": null,
+          "date_display": "Ongoing",
+          "category": "volunteer",
+          "details": "Seeking families with info to share for heritage months. Contact diversitycouncilstc@gmail.com",
+          "links": []
+        }
+      ],
+      "auto_curated": true
+    },
     {
       "folder_date": "2026-12-02",
       "pdf_file": "2026-12-02_wednesday_folder.pdf",
