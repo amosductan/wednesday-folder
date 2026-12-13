@@ -37,8 +37,15 @@ def send(message, silent=False):
 
 
 def pipeline_success(maya_result, isaac_result, pushed):
-    """Send a success summary."""
-    parts = ["🏫 <b>Ductan Kids — Pipeline OK</b>"]
+    """Send a summary only when the run produced something new.
+
+    Since 2026-12-13 a run with no new email and nothing pushed sends nothing:
+    the twice-weekly "Pipeline OK" ping was noise. Failures still alert loudly.
+    """
+    if not (maya_result or isaac_result or pushed):
+        print("[Telegram] Nothing new this run - no message sent")
+        return False
+    parts = ["🏫 <b>Ductan Kids — new school updates</b>"]
     if maya_result:
         parts.append(f"📄 Maya: {maya_result}")
     else:

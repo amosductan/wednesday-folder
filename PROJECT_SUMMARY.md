@@ -1,5 +1,12 @@
 # Ductan Kids — School Updates Website
 
+> **SUPERSEDED 2026-07-10 by Family Manager** (`../Family Manager/`). The July
+> 2026 machine reset killed this pipeline's Gmail-OAuth `credentials/` dir, its
+> Task Scheduler entry, and C:\Python314 — it has NOT run since 7/01 and should
+> not be revived. Family Manager re-ingests the same senders via IMAP and
+> imported this project's 28-week curated season as its seed. Keep this folder
+> for the GitHub Pages site + the PDF/JSON archive.
+
 ## Overview
 Automated website that tracks school newsletters for both Ductan children. Emails are fetched from Gmail, processed, and deployed to GitHub Pages on a recurring schedule — fully hands-off.
 
