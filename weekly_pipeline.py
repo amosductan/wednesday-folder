@@ -216,6 +216,15 @@ def backup_site():
             old.unlink()
 
 
+def isaac_downloaded(out: str) -> int:
+    """How many newsletters fetch_socds.py downloaded. It always prints
+    "COMPLETE: N downloaded, ...", so the word alone means nothing new (2026-12-13:
+    that made every run look like news)."""
+    import re
+    m = re.search(r"COMPLETE:\s*(\d+)\s+downloaded", out or "")
+    return int(m.group(1)) if m else 0
+
+
 def send_notification():
     """Send Telegram notification with pipeline results."""
     try:
@@ -251,7 +260,7 @@ def main():
     isaac_ok, isaac_out = run_step(
         "Isaac Fetch", "fetch_socds.py", retries=3, delay=60, critical=True
     )
-    if isaac_ok and "downloaded" in isaac_out.lower():
+    if isaac_ok and isaac_downloaded(isaac_out) > 0:
         pipeline_results["isaac"] = "New newsletter fetched"
 
     # Step 3: Process any unprocessed Maya PDFs → raw text → auto-curate events
