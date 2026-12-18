@@ -1,8 +1,29 @@
 {
   "school": "St. Cloud Elementary School",
   "mascot": "Jaguars",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-18",
   "weeks": [
+    {
+      "folder_date": "2026-12-16",
+      "pdf_file": "2026-12-16_wednesday_folder.pdf",
+      "summary": "See events for details.",
+      "events": [
+        {
+          "title": "PTA Membership",
+          "date": null,
+          "date_display": "2025-26 School Year",
+          "category": "membership",
+          "details": "$15 membership. Email membership@stcloudpta.org",
+          "links": [
+            {
+              "label": "Join the PTA",
+              "url": "https://stcloudpta.givebacks.com/shop"
+            }
+          ]
+        }
+      ],
+      "auto_curated": true
+    },
     {
       "folder_date": "2026-12-09",
       "pdf_file": "2026-12-09_wednesday_folder.pdf",
